@@ -1,0 +1,21 @@
+// items are stored in the correct canonical order. Bible book groups follow the 66-book WEBP Protestant canon.
+window.BIBLE_CHALLENGES=[
+{id:'commandments',title:'The Ten Commandments',category:'Old Testament',icon:'▤',reference:'Exodus 20:1–17',items:['You shall have no other gods','You shall not make idols','You shall not misuse the name of the Lord','Remember the Sabbath day and keep it holy','Honor your father and your mother','You shall not murder','You shall not commit adultery','You shall not steal','You shall not give false testimony','You shall not covet']},
+{id:'plagues',title:'The Ten Plagues',category:'Old Testament',icon:'𓆏',reference:'Exodus 7–12',items:['Water turned to blood','Frogs','Gnats (or lice)','Flies','Death of livestock','Boils','Hail','Locusts','Darkness','Death of the firstborn']},
+{id:'creation',title:'Seven Days of Creation',category:'Old Testament',icon:'☼',reference:'Genesis 1:1–2:3',items:['Light','Sky','Dry land, seas, and plants','Sun, moon, and stars','Sea creatures and birds','Land animals and humankind','God rests and blesses the day']},
+{id:'torah',title:'Torah / Pentateuch',category:'Old Testament',icon:'▤',reference:'WEBP · 5 books',items:['Genesis','Exodus','Leviticus','Numbers','Deuteronomy']},
+{id:'history',title:'Historical Books',category:'Old Testament',icon:'🏛',reference:'WEBP · 12 books',items:['Joshua','Judges','Ruth','1 Samuel','2 Samuel','1 Kings','2 Kings','1 Chronicles','2 Chronicles','Ezra','Nehemiah','Esther']},
+{id:'poetry',title:'Poetry and Wisdom',category:'Old Testament',icon:'✒',reference:'WEBP · 5 books',items:['Job','Psalms','Proverbs','Ecclesiastes','Song of Solomon']},
+{id:'major',title:'Major Prophets',category:'Old Testament',icon:'📜',reference:'WEBP · 5 books',items:['Isaiah','Jeremiah','Lamentations','Ezekiel','Daniel']},
+{id:'minor',title:'Minor Prophets',category:'Old Testament',icon:'📜',reference:'WEBP · 12 books',items:['Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi']},
+{id:'gospels-history',title:'Gospels & Church History',category:'New Testament',icon:'✝',reference:'WEBP · 5 books',items:['Matthew','Mark','Luke','John','Acts']},
+{id:'pauline',title:'Pauline Epistles',category:'New Testament',icon:'✉',reference:'WEBP · 13 books',items:['Romans','1 Corinthians','2 Corinthians','Galatians','Ephesians','Philippians','Colossians','1 Thessalonians','2 Thessalonians','1 Timothy','2 Timothy','Titus','Philemon']},
+{id:'general-prophecy',title:'General Epistles & Prophecy',category:'New Testament',icon:'✉',reference:'WEBP · 9 books',items:['Hebrews','James','1 Peter','2 Peter','1 John','2 John','3 John','Jude','Revelation']},
+{id:'apostles',title:'The Twelve Apostles',category:'New Testament',icon:'✧',reference:'Matthew 10:2–4',items:['Simon (Peter)','Andrew','James son of Zebedee','John','Philip','Bartholomew','Thomas','Matthew','James son of Alphaeus','Thaddaeus','Simon the Zealot','Judas Iscariot']},
+{id:'fruit',title:'Fruit of the Spirit',category:'New Testament',icon:'✿',reference:'Galatians 5:22–23',items:['Love','Joy','Peace','Patience','Kindness','Goodness','Faithfulness','Gentleness','Self-control']},
+{id:'beatitudes',title:'The Beatitudes',category:'New Testament',icon:'⌁',reference:'Matthew 5:3–10',items:['Poor in spirit','Those who mourn','The meek','Those who hunger and thirst for righteousness','The merciful','The pure in heart','The peacemakers','Those persecuted for righteousness']},
+{id:'armor',title:'The Armor of God',category:'New Testament',icon:'⬡',reference:'Ephesians 6:14–17',items:['Belt of truth','Breastplate of righteousness','Feet fitted with the readiness of the gospel of peace','Shield of faith','Helmet of salvation','Sword of the Spirit']},
+{id:'churches',title:'Seven Churches',category:'New Testament',icon:'⌂',reference:'Revelation 2–3',items:['Ephesus','Smyrna','Pergamum','Thyatira','Sardis','Philadelphia','Laodicea']},
+{id:'holyweek',title:'Events of Holy Week',category:'New Testament',icon:'🌿',reference:'Matthew 21–28 · Mark 11–16 · Luke 19–24 · John 12–20',items:['Triumphal entry into Jerusalem','Jesus cleanses the temple','The Last Supper','Jesus prays in Gethsemane','Jesus is arrested','Jesus is tried and sentenced','Jesus is crucified','Jesus is buried','Jesus rises from the dead']}
+];
+
